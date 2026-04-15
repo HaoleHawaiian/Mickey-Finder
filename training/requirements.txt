@@ -1,0 +1,5 @@
+# Pin versions for reproducible Core ML export; bump intentionally when validating export.
+ultralytics>=8.3.0,<9
+coremltools>=8.0,<9
+torch>=2.1.0
+torchvision>=0.16.0

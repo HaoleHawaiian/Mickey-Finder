@@ -1,0 +1,21 @@
+# Python
+training/.venv/
+**/__pycache__/
+*.py[cod]
+runs/
+
+# Dataset media (keep local or use LFS)
+datasets/hidden_mickey/images/
+datasets/hidden_mickey/labels/
+
+# Xcode / macOS
+ios/**/DerivedData/
+ios/**/*.xcuserstate
+ios/**/xcuserdata/
+.DS_Store
+
+# Exported / bundled models (optional: remove line to commit small mlpackage)
+*.mlpackage/
+*.mlmodel
+*.pt
+*.onnx

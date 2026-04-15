@@ -1,0 +1,10 @@
+# YOLO dataset config — paths are relative to this file's directory.
+# Place images under ../datasets/hidden_mickey/images/{train,val}
+# and matching YOLO label .txt files under ../datasets/hidden_mickey/labels/{train,val}.
+
+path: ../datasets/hidden_mickey
+train: images/train
+val: images/val
+
+names:
+  0: hidden_mickey
